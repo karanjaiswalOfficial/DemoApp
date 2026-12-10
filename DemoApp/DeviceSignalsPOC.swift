@@ -36,6 +36,8 @@ final class DeviceSignalsCollector: ObservableObject {
     private var latestSSID: String = "Checking..."
 
     func collectAndPrint() {
+        print("hello")
+        print("feature_2")
         startNetworkMonitorIfNeeded()
         fetchCurrentSSID()
         rebuildSections()
