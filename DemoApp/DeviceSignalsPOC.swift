@@ -38,6 +38,7 @@ final class DeviceSignalsCollector: ObservableObject {
     func collectAndPrint() {
         print("hello")
         print("feature_2")
+        print("feature_3")
         startNetworkMonitorIfNeeded()
         fetchCurrentSSID()
         rebuildSections()
