@@ -6,6 +6,10 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		99917F3130B0FE080045E471 /* KNPlayer in Frameworks */ = {isa = PBXBuildFile; productRef = 99917F3030B0FE080045E471 /* KNPlayer */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		99917F1730B0FDB60045E471 /* DemoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DemoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -35,6 +39,7 @@
 		99917F1430B0FDB60045E471 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				99917F3130B0FE080045E471 /* KNPlayer in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -73,6 +78,9 @@
 				99917F1930B0FDB60045E471 /* DemoApp */,
 			);
 			name = DemoApp;
+			packageProductDependencies = (
+				99917F3030B0FE080045E471 /* KNPlayer */,
+			);
 			productName = DemoApp;
 			productReference = 99917F1730B0FDB60045E471 /* DemoApp.app */;
 			productType = "com.apple.product-type.application";
@@ -101,6 +109,9 @@
 			);
 			mainGroup = 99917F0E30B0FDB60045E471;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				99917F2F30B0FE080045E471 /* XCRemoteSwiftPackageReference "KNPlayer" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 99917F1830B0FDB60045E471 /* Products */;
 			projectDirPath = "";
@@ -245,7 +256,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -303,7 +314,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -333,6 +344,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		99917F2F30B0FE080045E471 /* XCRemoteSwiftPackageReference "KNPlayer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/karanjaiswalOfficial/KNPlayer.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		99917F3030B0FE080045E471 /* KNPlayer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99917F2F30B0FE080045E471 /* XCRemoteSwiftPackageReference "KNPlayer" */;
+			productName = KNPlayer;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 99917F0F30B0FDB60045E471 /* Project object */;
 	validationLevel = 1;

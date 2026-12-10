@@ -1,0 +1,15 @@
+{
+  "originHash" : "3bfeec4e17a770c1a447ac7cc5cf0a75d77cbb05713a9395d26035eee84e692b",
+  "pins" : [
+    {
+      "identity" : "knplayer",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/karanjaiswalOfficial/KNPlayer.git",
+      "state" : {
+        "revision" : "6e536c595b763e360c1723b9d0a011e4270e2f8c",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
